@@ -15,12 +15,16 @@ Proxy settings
 
 # Install
 
-Clone the project from github repository then install sbt dependencies for the project by running the followind commands. These steps may took a while.
+Clone the project from github repository then install sbt dependencies by running the following commands. These steps may took a while.
 
 ```
 git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp
 sbt install
-sbt run
 ```
 
+Define the environment properties that are part of the application.conf
+
+```
+sbt run
+```
 By default this will run a NettyServer listening for HTTP on Listening for HTTP on **/localhost:9000**
