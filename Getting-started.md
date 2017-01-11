@@ -1,8 +1,8 @@
 # Dependencies
 
-## Install sbt 
-
-**Windows:** [http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html )
+### Install sbt
+1. **On windows** by following this documentation[ here the link ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ).  After install, ensure that your `$PATH_TO_SBT\bin`,is added to the `Path` environment variable, this should be automatically done if you are using _.msi_ package. 
+2. **On linux** by following this [link](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
 
 # Installation 
 
