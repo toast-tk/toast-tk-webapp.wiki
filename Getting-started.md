@@ -24,6 +24,21 @@ Proxy settings
 git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp
 sbt install
 ```
+
+* Download and install front-end dependencies and libraries by running the following command:
+
+`sbt compile`
+
+or Manually by running (not really recommanded, _unless sbt compile don't work_)
+
+```
+npm install
+node ./node_modules/bower/bin/bower install
+node ./node_modules/gulp/bin/gulp
+rm -rf ./app/assets/libs
+mv -f ./libs ./app/assets
+```
+
 * Define the environment properties that are part of `conf/application.conf`:
 ```
 MONGOHQ_URL: mongodb db uri, for a local and default install -> "mongodb://localhost:27017/play_db"
