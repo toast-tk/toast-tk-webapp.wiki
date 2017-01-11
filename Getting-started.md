@@ -20,4 +20,7 @@ Clone the project from github repository then install sbt dependencies for the p
 ```
 git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp
 sbt install
+sbt run
 ```
+
+By default this will run a NettyServer listening for HTTP on Listening for HTTP on **/localhost:9000**
