@@ -1,8 +1,8 @@
 # Dependencies
 
 ### Install sbt
-1. **On windows** by following this documentation[ here the link ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ).  After install, ensure that your `%SBT_HOME%\bin`,is added to the `Path` environment variable, this should be automatically done if you are using _.msi_ package. 
-2. **On linux** by following this [link](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
+1. **On Windows** by following this documentation[ here the link ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ).  After install, ensure that your `%SBT_HOME%\bin`,is added to the `Path` environment variable, this should be automatically done if you are using _.msi_ package. 
+2. **On Linux** by following this [link](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
 3. **Proxy config**. To use sbt from behind a proxy, we should update settings on the `%SBT_HOME%\conf\sbtconfig.txt` file by adding the following lines:
 
 ```
@@ -12,6 +12,10 @@ Proxy settings
 -Dhttps.proxyHost=192.168.0.150 
 -Dhttps.proxyPort=8080
 ```
+
+### Install npm 
+1. **On Windows** by following this [link](https://nodejs.org/en/)
+2. **On Linux** by running `sudo apt-get install npm`
 
 # Install
 
