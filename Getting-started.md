@@ -15,15 +15,18 @@ Proxy settings
 
 # Install
 
-Clone the project from github repository then install sbt dependencies by running the following commands. These steps may took a while.
-
+* Clone the project from github repository then install sbt dependencies by running the following commands. These steps may took a while.
 ```
 git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp
 sbt install
 ```
-
-Define the environment properties that are part of the application.conf
-
+* Define the environment properties that are part of the application.conf
+```
+MONGOHQ_URL: mongodb db uri, for a local and default install -> "mongodb://localhost:27017/play_db"
+SENDGRID_RECIPIENTS: list of administrator emails separated by a comma ","
+SENDGRID_APIKEY: valid sendgrid api key if you are willing to use the registration functionality
+```
+* Run NettyServer :
 ```
 sbt run
 ```
