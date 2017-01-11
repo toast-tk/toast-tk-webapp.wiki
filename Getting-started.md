@@ -3,9 +3,21 @@
 ### Install sbt
 1. **On windows** by following this documentation[ here the link ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ).  After install, ensure that your `$PATH_TO_SBT\bin`,is added to the `Path` environment variable, this should be automatically done if you are using _.msi_ package. 
 2. **On linux** by following this [link](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
+3. **Proxy config**. To use sbt from behind a proxy, we should update settings on the `%SBT_HOME%conf\sbtconfig.txt` file by adding the following lines:
 
-# Installation 
+```
+Proxy settings
+-Dhttp.proxyHost=192.168.0.150 
+-Dhttp.proxyPort=8080
+-Dhttps.proxyHost=192.168.0.150 
+-Dhttps.proxyPort=8080
+```
+
+# Install
 
 clone the project 
 
-* `git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp`
+```
+git clone https://github.com/toast-tk/toast-tk-webapp.git && cd toast-tk-webapp
+sbt install
+```
