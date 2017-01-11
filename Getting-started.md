@@ -1,12 +1,10 @@
-# Welcome to the toast-tk-webapp wiki!
+# Dependencies
 
-## Dependencies
-
-### Install sbt 
+## Install sbt 
 
 **Windows:** [http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html )
 
-## Installation 
+# Installation 
 
 clone the project 
 
