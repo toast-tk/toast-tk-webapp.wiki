@@ -16,6 +16,12 @@ Proxy settings
 ### Install npm 
 1. **On Windows** by following this [link](https://nodejs.org/en/)
 2. **On Linux** by running `sudo apt-get install npm`
+3. **Proxy config**, To use npm from behind a proxy
+
+```
+npm config set proxy http://proxy.company.com:8080
+npm config set https-proxy http://proxy.company.com:8080
+```
 
 # Install
 
