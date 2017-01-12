@@ -37,6 +37,7 @@ npm config set https-proxy http://proxy.company.com:8080
   "strict-ssl": false
 ```
 ### Install mongodb
+**Mongodb** is required to persist data. We recommend using  v3.2.11 . Please note, that the 3.4 version is not already supported.
 
 1. **On Windows** by following this [link](https://www.mongodb.com/download)
 2. **On linux** you can downoload package or use `sudo apt-get install mongodb`
