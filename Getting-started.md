@@ -78,3 +78,9 @@ sbt run
 By default this will run a NettyServer listening for HTTP on Listening for HTTP on **/localhost:9000**
 
 * Connect to the webapp : default username/password is admin/admin
+
+# Deploy
+
+To create a deployable distribution of the webapp, run `sbt dist`. This will create `target\universal\toast-tk-webapp-x.x.x.zip`. 
+
+You can transfer this package to your server, unpackage it then run `./bin/toast-tk-webapp(.bat)`
