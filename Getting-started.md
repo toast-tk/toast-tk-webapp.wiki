@@ -32,6 +32,11 @@ npm config set https-proxy http://proxy.company.com:8080
   "https-proxy":"http://yourProxy:yourPort",
   "strict-ssl": false
 ```
+### Install mongodb
+
+1. **On Windows** by following this [link](https://www.mongodb.com/download)
+2. **On linux** you can downoload package or use `sudo apt-get install mongodb`
+3. **Run** a `mongod` process
 
 # Install
 
