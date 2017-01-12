@@ -77,6 +77,10 @@ sbt run
 ```
 By default this will run a NettyServer listening for HTTP on Listening for HTTP on **/localhost:9000**
 
+* Go to your favorite browser
+```
+http://localhost:9000/
+```
 * Connect to the webapp : default username/password is admin/admin
 
 # Deploy
