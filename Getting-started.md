@@ -76,3 +76,5 @@ SENDGRID_APIKEY: valid sendgrid api key if you are willing to use the registrati
 sbt run
 ```
 By default this will run a NettyServer listening for HTTP on Listening for HTTP on **/localhost:9000**
+
+* Connect to the webapp : default username/password is admin/admin
