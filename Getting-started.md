@@ -22,6 +22,16 @@ Proxy settings
 npm config set proxy http://proxy.company.com:8080
 npm config set https-proxy http://proxy.company.com:8080
 ```
+### Configure bower 
+**Bower** is by default injected as an npm module for our project. Here we recommend only to configure proxy for the local project.
+
+1. **Proxy Config** once your project is cloned, and before doing `sbt compile` _(see install section)_, you should add/update the following parameters in `.bowerrc` file.
+
+```
+  "proxy": "http://yourProxy:yourPort",
+  "https-proxy":"http://yourProxy:yourPort",
+  "strict-ssl": false
+```
 
 # Install
 
