@@ -1,5 +1,9 @@
 # Dependencies
 
+### Java 8 JDK
+
+* jdk1.8.x is required for developers to build and compile application. You can download and install it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
 ### Install sbt
 1. **On Windows** by following this documentation[ here the link ](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Windows.html ).  After install, ensure that your `%SBT_HOME%\bin`,is added to the `Path` environment variable, this should be automatically done if you are using _.msi_ package. 
 2. **On Linux** by following this [link](http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
