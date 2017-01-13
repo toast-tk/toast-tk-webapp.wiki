@@ -17,6 +17,8 @@ Proxy settings
 -Dhttps.proxyPort=8080
 ```
 
+_Note: Don't forget, if you are using **"java sbt-launch.jar"** (through and IDE plugin maybe). You need to add these proxy settings to your JVM options._
+
 ### Install npm 
 1. **On Windows** by following this [link](https://nodejs.org/en/)
 2. **On Linux** by running `sudo apt-get install npm`
